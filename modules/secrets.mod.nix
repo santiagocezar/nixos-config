@@ -1,12 +1,9 @@
 { sources, ... }:
-let
-  sops-nix = import sources.sops-nix;
-in
 {
   e123.nixos = {
 
     imports = [
-      sops-nix.nixosModules.sops
+      "${sources.sops-nix}/modules/sops"
     ];
 
     sops.defaultSopsFile = ./secrets.yaml;
