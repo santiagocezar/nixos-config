@@ -7,7 +7,7 @@
       nixpkgs.flake.source = sources.nixpkgs;
 
       nix = {
-        package = pkgs.lix;
+        package = pkgs.lixPackageSets.latest.lix;
         settings = {
           # Enable flakes
           experimental-features = [
