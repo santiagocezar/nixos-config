@@ -6,6 +6,7 @@
         enable = true;
         settings.PasswordAuthentication = false;
       };
+      services.tailscale.enable = true;
       environment.systemPackages = [ pkgs.ghostty.terminfo ];
       services.fail2ban = {
         enable = true;
@@ -24,7 +25,6 @@
         serviceUMask = "0002";
         settings.dir = "/var/lib/downloads";
       };
-      services.tailscale.enable = true;
       services.inadyn = {
         enable = true;
         settings.provider."cloudflare.com" = {
