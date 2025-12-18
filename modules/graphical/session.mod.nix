@@ -30,6 +30,16 @@
 
       environment.systemPackages = with pkgs; [
         gnupg
+        (catppuccin-kde.override {
+          flavour = [ "mocha" ];
+          accents = [
+            "lavender"
+            "blue"
+            "sapphire"
+            "sky"
+            "teal"
+          ];
+        })
         # gnome.seahorse
         # kdePackages.ktexteditor # This adds PolKit support to kate? [^1]
       ];
