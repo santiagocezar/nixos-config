@@ -1,15 +1,25 @@
 {
   "version": "1",
   "sources": {
+    "disko": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "nix-community",
+      "repo": "disko",
+      "branch": "master",
+      "revision": "916506443ecd0d0b4a0f4cf9d40a3c22ce39b378",
+      "url": "https://github.com/nix-community/disko/archive/916506443ecd0d0b4a0f4cf9d40a3c22ce39b378.tar.gz",
+      "hash": "sha256-P0kM+5o+DKnB6raXgFEk3azw8Wqg5FL6wyl9jD+G5a4="
+    },
     "home-manager": {
       "type": "GitHub",
       "fetchType": "tarball",
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "revision": "09de9577d47d8bffb11c449b6a3d24e32ac16c99",
-      "url": "https://github.com/nix-community/home-manager/archive/09de9577d47d8bffb11c449b6a3d24e32ac16c99.tar.gz",
-      "hash": "sha256-7Lxp/PfOy4h3QIDtmWG/EgycaswqRSkDX4DGtet14NE="
+      "revision": "bdaa3743831168787f528570f2b87963e72a2f23",
+      "url": "https://github.com/nix-community/home-manager/archive/bdaa3743831168787f528570f2b87963e72a2f23.tar.gz",
+      "hash": "sha256-ZhgbFGQGeJaZ/xkwyHlgUCeHuIdEDqugYkObPL0NCyo="
     },
     "lanzaboote": {
       "type": "GitHub",
@@ -32,15 +42,25 @@
       "url": "https://github.com/nix-community/nix-index-database/archive/82befcf7dc77c909b0f2a09f5da910ec95c5b78f.tar.gz",
       "hash": "sha256-d3NBA9zEtBu2JFMnTBqWj7Tmi7R5OikoU2ycrdhQEws="
     },
+    "nixos-anywhere": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "nix-community",
+      "repo": "nixos-anywhere",
+      "branch": "main",
+      "revision": "e86fad431cf9161ca39747972bd255897572dc3b",
+      "url": "https://github.com/nix-community/nixos-anywhere/archive/e86fad431cf9161ca39747972bd255897572dc3b.tar.gz",
+      "hash": "sha256-DdJ0OIngRjekqXJauSQ8y9vyDO24dX8v7DiaWmxk7PU="
+    },
     "nixpkgs": {
       "type": "GitHub",
       "fetchType": "tarball",
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "revision": "1306659b587dc277866c7b69eb97e5f07864d8c4",
-      "url": "https://github.com/NixOS/nixpkgs/archive/1306659b587dc277866c7b69eb97e5f07864d8c4.tar.gz",
-      "hash": "sha256-KJ2wa/BLSrTqDjbfyNx70ov/HdgNBCBBSQP3BIzKnv4="
+      "revision": "9f0c42f8bc7151b8e7e5840fb3bd454ad850d8c5",
+      "url": "https://github.com/NixOS/nixpkgs/archive/9f0c42f8bc7151b8e7e5840fb3bd454ad850d8c5.tar.gz",
+      "hash": "sha256-UWYqmD7JFBEDBHWYcqE6s6c77pWdcU/i+bwD6XxMb8A="
     },
     "sops-nix": {
       "type": "GitHub",

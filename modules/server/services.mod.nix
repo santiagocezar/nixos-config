@@ -6,7 +6,10 @@
         enable = true;
         settings.PasswordAuthentication = false;
       };
-      services.tailscale.enable = true;
+      users.users.root.openssh.authorizedKeys.keys = [
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHvS8ODYEZFVoouLdbt+9NCTZcbqhyP9/VC3ef9tPYy6 santi@adachi00"
+      ];
+      # services.tailscale.enable = true;
       environment.systemPackages = [ pkgs.ghostty.terminfo ];
       services.fail2ban = {
         enable = true;
@@ -16,7 +19,11 @@
       };
     };
 
-  _srv.nixos =
+  eggcarrier.nixos = [
+    /home/santi/src/work/peon-project/peon-nix/nixos-module.nix
+  ];
+
+  e123.nixos =
     { config, pkgs, ... }:
     {
       services.aria2 = {
@@ -111,15 +118,5 @@
           };
         };
       };
-
-      # services.jellyfin = {
-      #   enable = true;
-      #   openFirewall = true;
-      # };
-      # environment.systemPackages = [
-      #   pkgs.jellyfin
-      #   pkgs.jellyfin-web
-      #   pkgs.jellyfin-ffmpeg
-      # ];
     };
 }

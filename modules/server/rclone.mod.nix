@@ -1,5 +1,5 @@
 {
-  _srv.nixos =
+  e123.nixos =
     { config, pkgs, ... }:
     let
       rcloneCfg = pkgs.writeText "rclone.conf" ''
