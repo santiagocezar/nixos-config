@@ -6,7 +6,7 @@ nixos-cloud:
 
     eval $(ssh-agent);
 
-    nh os switch -f . "nixos.eggcarrier" --target-host root@eggcarrier
+    nh os switch -f . "nixos.eggcarrier" --target-host root@eggcarrier --show-trace
 
 home:
     nh home switch -f . "home.$HOSTNAME"
