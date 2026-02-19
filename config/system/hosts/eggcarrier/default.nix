@@ -9,6 +9,7 @@
 
     ../../peripherals/network/network-manager.nix
 
+    ../../services/microbin.nix
     ../../services/podman.nix
 
     ../../users/santi.nix
