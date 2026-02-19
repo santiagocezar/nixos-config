@@ -24,5 +24,11 @@
 
   networking.hostName = "adachix00";
 
+  boot.kernelParams = [
+    "rtw88_pci.disable_msi=Y"
+    "rtw88_pci.disable_aspm=Y"
+    "rtw88_core.disable_lps_deep=Y"
+  ];
+
   sops.age.keyFile = "/home/santi/.config/sops/age/keys.txt";
 }
