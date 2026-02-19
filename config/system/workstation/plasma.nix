@@ -4,16 +4,11 @@
   services.xserver.enable = true;
 
   environment.variables = {
-    # temp workaround https://github.com/NixOS/nixpkgs/issues/357152
-    MESA_DISK_CACHE_MULTI_FILE = "1";
-    # https://github.com/ghostty-org/ghostty/discussions/8899#discussioncomment-14717979
     GTK_IM_MODULE = "simple";
   };
-  services.xserver.displayManager.importedVariables = [ "MESA_DISK_CACHE_MULTI_FILE" ];
 
   # Enable the KDE Plasma Desktop Environment.
-  services.displayManager.sddm.enable = true;
-  services.displayManager.sddm.wayland.enable = true;
+  services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6.enable = true;
 
   # Configure keymap in X11
