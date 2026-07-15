@@ -9,10 +9,12 @@
 
     ../../peripherals/network/network-manager.nix
 
-    ../../services/microbin.nix
     ../../services/podman.nix
+    # ../../services/plausible.nix
+    ../../services/vikunja.nix
 
     ../../users/santi.nix
+    ../../users/javier.nix
 
     /home/santi/src/work/peon-project/peon-nix/nixos-module.nix
   ];

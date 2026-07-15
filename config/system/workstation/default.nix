@@ -7,6 +7,7 @@
     ./plasma.nix
     ./plymouth.nix
     ./programs.nix
+    ./fhs-compat.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;

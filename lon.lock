@@ -7,9 +7,9 @@
       "owner": "nix-community",
       "repo": "disko",
       "branch": "master",
-      "revision": "92fceb111901a6f13e81199be4fab95fce86a5c9",
-      "url": "https://github.com/nix-community/disko/archive/92fceb111901a6f13e81199be4fab95fce86a5c9.tar.gz",
-      "hash": "sha256-89m5VKxIs8QNiIvLsxHu5NpyhDsoXTtoN801IAurnW4="
+      "revision": "ff8702b4de27f72b4c78573dfb89ec74e36abdf1",
+      "url": "https://github.com/nix-community/disko/archive/ff8702b4de27f72b4c78573dfb89ec74e36abdf1.tar.gz",
+      "hash": "sha256-RxWs5ND31KzTG7wvMM+PMfUjyNpmIEr999lqNARaM5o="
     },
     "home-manager": {
       "type": "GitHub",
@@ -17,9 +17,9 @@
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "revision": "b3ccd4bb262f4e6d3248b46cede92b90c4a42094",
-      "url": "https://github.com/nix-community/home-manager/archive/b3ccd4bb262f4e6d3248b46cede92b90c4a42094.tar.gz",
-      "hash": "sha256-xK5kl3OBZaF1VwziVMX+SZ2LT9Fbu5o8vRDt78uR7no="
+      "revision": "a1645f40777620c4bd2b6d854b290c2fc354a266",
+      "url": "https://github.com/nix-community/home-manager/archive/a1645f40777620c4bd2b6d854b290c2fc354a266.tar.gz",
+      "hash": "sha256-E/ElL373TO8lQ2aMvYyzN+k4xkVaUGoRqoa8AtM71tI="
     },
     "lanzaboote": {
       "type": "GitHub",
@@ -28,9 +28,9 @@
       "owner": "nix-community",
       "repo": "lanzaboote",
       "branch": "master",
-      "revision": "v0.4.3",
-      "url": "https://github.com/nix-community/lanzaboote/archive/v0.4.3.tar.gz",
-      "hash": "sha256-If6vQ+KvtKs3ARBO9G3l+4wFSCYtRBrwX1z+I+B61wQ="
+      "revision": "v1.1.0",
+      "url": "https://github.com/nix-community/lanzaboote/archive/v1.1.0.tar.gz",
+      "hash": "sha256-hqijVSEETttmo8Okql9/LG0Ua34hdciKW1a5zzlj8mU="
     },
     "nix-index-database": {
       "type": "GitHub",
@@ -38,9 +38,9 @@
       "owner": "nix-community",
       "repo": "nix-index-database",
       "branch": "main",
-      "revision": "efec7aaad8d43f8e5194df46a007456093c40f88",
-      "url": "https://github.com/nix-community/nix-index-database/archive/efec7aaad8d43f8e5194df46a007456093c40f88.tar.gz",
-      "hash": "sha256-UIKOwG0D9XVIJfNWg6+gENAvQP+7LO46eO0Jpe+ItJ0="
+      "revision": "fab14c7b63499d57cb6673d5690168c3ec42b99a",
+      "url": "https://github.com/nix-community/nix-index-database/archive/fab14c7b63499d57cb6673d5690168c3ec42b99a.tar.gz",
+      "hash": "sha256-jzisD+3wWZPC4QvAsKtYguiGsmlH2SN3Mjx5LWd68Ok="
     },
     "nixos-anywhere": {
       "type": "GitHub",
@@ -48,9 +48,9 @@
       "owner": "nix-community",
       "repo": "nixos-anywhere",
       "branch": "main",
-      "revision": "92f82c5196a5f8588be4967e535c4cfd35e85902",
-      "url": "https://github.com/nix-community/nixos-anywhere/archive/92f82c5196a5f8588be4967e535c4cfd35e85902.tar.gz",
-      "hash": "sha256-D+RQ+DaIC/GVwv5lUs7e8jSmh8aPc77Kg/gRjaS25Zk="
+      "revision": "4dfb813db065afb0aba1f61658ef77993d382db1",
+      "url": "https://github.com/nix-community/nixos-anywhere/archive/4dfb813db065afb0aba1f61658ef77993d382db1.tar.gz",
+      "hash": "sha256-UwamW3kYf/7vSsYq2VRb3VBq8A1hvOiLzXVnJeKVS38="
     },
     "nixpkgs": {
       "type": "GitHub",
@@ -58,20 +58,19 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "revision": "0182a361324364ae3f436a63005877674cf45efb",
-      "url": "https://github.com/NixOS/nixpkgs/archive/0182a361324364ae3f436a63005877674cf45efb.tar.gz",
-      "hash": "sha256-0NBlEBKkN3lufyvFegY4TYv5mCNHbi5OmBDrzihbBMQ="
+      "revision": "d407951447dcd00442e97087bf374aad70c04cea",
+      "url": "https://github.com/NixOS/nixpkgs/archive/d407951447dcd00442e97087bf374aad70c04cea.tar.gz",
+      "hash": "sha256-8i/87eeoqiGE4yOTjwSA3Eh/ziJRQEmd/unYU+K27sk="
     },
     "sops-nix": {
       "type": "GitHub",
       "fetchType": "tarball",
-      "frozen": true,
       "owner": "Mic92",
       "repo": "sops-nix",
       "branch": "master",
-      "revision": "5aca6ff67264321d47856a2ed183729271107c9c",
-      "url": "https://github.com/Mic92/sops-nix/archive/5aca6ff67264321d47856a2ed183729271107c9c.tar.gz",
-      "hash": "sha256-EyyvCzXoHrbL467YSsQBTWWg4sR96MH1sPpKoSOelB4="
+      "revision": "f1406619a3884cd5c47992a70b8b35c9c0fcb4c9",
+      "url": "https://github.com/Mic92/sops-nix/archive/f1406619a3884cd5c47992a70b8b35c9c0fcb4c9.tar.gz",
+      "hash": "sha256-aCWC8ngycU7OdJrU2+Je3qf+1a2ykuBvpPhZT/9tXMc="
     }
   }
 }

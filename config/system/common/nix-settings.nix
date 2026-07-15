@@ -21,6 +21,7 @@
       ];
       auto-optimise-store = true;
       trusted-public-keys = [ "e123:yqa6CRpymC7WLiD5pHVrEyqvhXQLSbxl4bOAdlA8/eY=" ];
+      trusted-users = [ "@wheel" ];
     };
 
     registry.nixpkgs.to = {

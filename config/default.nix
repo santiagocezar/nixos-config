@@ -21,13 +21,14 @@ in
   nixos = {
     adachix00 = host "adachix00";
     eggcarrier = host "eggcarrier";
+    e123 = host "e123";
   };
 
   home = home-manager.lib.homeManagerConfiguration {
     pkgs = import nixpkgs { };
     modules = [
-      ./home/common
-      ./home/workstation
+      ./home/common/path.nix
+      ./home/workstation/.
       {
         home.username = "santi";
         home.homeDirectory = "/home/santi";

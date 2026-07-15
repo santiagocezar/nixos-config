@@ -15,14 +15,18 @@
     ../../peripherals/printers.nix
 
     ../../services/podman.nix
+    ../../services/samba.nix
+    ../../services/apache.nix
 
     ../../users/santi.nix
 
     ../../workstation
     ../../workstation/extras/windows-shortcut.nix
+    ../../workstation/extras/xppen.nix
   ];
 
   networking.hostName = "adachix00";
+  services.tailscale.enable = true;
 
   boot.kernelParams = [
     "rtw88_pci.disable_msi=Y"

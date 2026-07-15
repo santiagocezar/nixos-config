@@ -1,10 +1,30 @@
 { config, pkgs, ... }:
 {
-  networking.hostName = "e123";
+  imports = [
+    ./hardware.nix
 
-  sops.age.keyFile = "/home/santi/.config/sops/age/keys.txt";
+    ../../bootloader/secure-systemd-boot.nix
+
+    ../../common
+
+    ../../peripherals/network/mdns.nix
+    ../../peripherals/network/network-manager.nix
+    ../../peripherals/network/resolved.nix
+
+    ../../peripherals/bluetooth.nix
+
+    ../../services/podman.nix
+
+    ../../users/santi.nix
+    ../../users/javier.nix
+  ];
+
+  networking.hostName = "e123";
+  services.tailscale.enable = true;
 
   fileSystems."/home".neededForBoot = true;
+
+  sops.age.keyFile = "/home/santi/.config/sops/age/keys.txt";
 
   boot.lanzaboote.pkiBundle = "/etc/secureboot";
 

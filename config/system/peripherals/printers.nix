@@ -9,10 +9,13 @@
   ];
 
   services.samba = {
-    package = pkgs.sambaFull;
+    # FIXME: not using sambaFull until https://github.com/nixos/nixpkgs/issues/493884 is fixed
+    package = pkgs.samba;
     enable = true; # for windows printers!
     openFirewall = true;
   };
+
+  services.printing.browsed.enable = false;
 
   users.users.santi.extraGroups = [ "samba" ];
 

@@ -3,7 +3,8 @@
   programs.nushell = {
     enable = true;
     extraConfig = ''
-      $env.PATH ++= [ "/home/santi/.bun/bin" ]
+      $env.PNPM_HOME = "/home/santi/.local/share/pnpm"
+      $env.PATH ++= [ "/home/santi/.bun/bin" "/home/santi/.cargo/bin" $env.PNPM_HOME ]
       $env.config = {
         show_banner: false
         keybindings: [

@@ -10,6 +10,8 @@
     vlc
     syncthingtray
     qbittorrent
+    blender
+    kdePackages.kdenlive
 
     # Development
     flatpak-builder
@@ -29,18 +31,36 @@
     # Utilities
     evtest
     kdePackages.partitionmanager
+    kdePackages.krfb
     mediawriter
     wl-clipboard
     xorg.xeyes
+
+    # esp-idf
+
+    xz
+    zlib
+    libxml2_13
+    # python3
+    libudev-zero
+    # stdenv.cc.cc
   ];
 
   programs.thunderbird.enable = true;
   programs.firefox.enable = true;
   programs.steam.enable = true;
   programs.direnv.enable = true;
-  programs.nix-ld.enable = true;
   programs.kdeconnect.enable = true;
   hardware.graphics.enable32Bit = true;
+  programs.wireshark = {
+    enable = true;
+    usbmon.enable = true;
+    package = pkgs.wireshark;
+  };
+
+  users.users.santi.extraGroups = [
+    "wireshark"
+  ];
 
   networking.firewall.allowedTCPPorts = [
     8010 # VLC

@@ -5,7 +5,7 @@
   ...
 }:
 let
-  lanzaboote = import sources.lanzaboote;
+  lanzaboote = import sources.lanzaboote { inherit pkgs; };
 in
 {
   imports = [

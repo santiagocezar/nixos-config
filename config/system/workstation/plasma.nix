@@ -25,8 +25,22 @@
     ];
   };
 
-  environment.systemPackages = [
-    pkgs.gnupg
+  environment.systemPackages = with pkgs; [
+    gnupg
+    kdePackages.qrca
+    kdePackages.oxygen
+    kdePackages.oxygen-icons
+    kdePackages.oxygen-sounds
+    # (kdePackages.spectacle.override {
+    #   tesseractLanguages = [
+    #     "equ"
+    #     "eng"
+    #     "spa"
+    #     "por"
+    #     "jpn"
+    #     "osd"
+    #   ];
+    # })
   ];
 
   programs.gnupg.agent = {

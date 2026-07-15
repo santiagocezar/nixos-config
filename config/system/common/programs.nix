@@ -13,12 +13,14 @@
     git
     htop
     jq
+    fd
+    bat
     just
     fzf # required for just --choose
     lon
     micro
     ncdu
-    neofetch
+    fastfetch
     nh
     nix-output-monitor
     p7zip
@@ -26,5 +28,6 @@
     sops
     unrar
     usbutils
+    zellij
   ];
 }
