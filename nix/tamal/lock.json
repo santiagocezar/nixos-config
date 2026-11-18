@@ -1,0 +1,12 @@
+{"v":"1.5.0"
+,"i":{
+"nixpkgs":{"sn":"nixpkgs-src","kd":[1,{"ft":0,"ur":"https://releases.nixos.org/nixos/unstable/nixos-26.11pre1105037.1c89083e451e/nixexprs.tar.zst","ms":[],"ex":"tar.zst"}],"ha":{"al":0,"vl":"sha256-LOv16TsMYV2/8BUYnhSxHkOASe7es2ORbqMeLlZJ8Hc="},"fv":"nixos-26.11pre1105037.1c89083e451e","ps":[]}
+,"disko":{"sn":"disko-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/disko/archive/cedd626e11b635470fa6f9fdb8ad79b0075dd7f9.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-3hSJlv8mUVnZPMWK2+CM7a9O+nR6Z4mCh27NfLCmTPc="},"fv":"cedd626e11b635470fa6f9fdb8ad79b0075dd7f9","ps":[]}
+,"home-manager":{"sn":"home-manager-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/home-manager/archive/095fef2f265c3c0da4fe315efba8f8a04495ab34.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-X6xa6sGA7RnJQuZGbFMC+K+KToWAlBDCCjJXfTwEPsw="},"fv":"095fef2f265c3c0da4fe315efba8f8a04495ab34","ps":[]}
+,"lanzaboote":{"sn":"lanzaboote-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/lanzaboote/archive/4b98333073bdaf9b1b5dd7d87c2dab96883b234e.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-aefPlhND0AelMxBw8g1R0JZKpm/Wkamhj49sbR60pHw="},"fv":"4b98333073bdaf9b1b5dd7d87c2dab96883b234e","ps":[]}
+,"nix-index-database":{"sn":"nix-index-database-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/nix-index-database/archive/93696586f3463024cceb089353539be95a38ae2b.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-v75hPw5NJ+mRRcwUzKi2OQtVSVv1hgq6ceAlPQB2kEE="},"fv":"93696586f3463024cceb089353539be95a38ae2b","ps":[]}
+,"nixos-anywhere":{"sn":"nixos-anywhere-src","kd":[1,{"ft":0,"ur":"https://github.com/nix-community/nixos-anywhere/archive/58132e1d1f813b845382a2aeca4203b18d2ac807.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-8h9MU32SjnFWIWRdtP9vYVNV5QrVbai8Oo1LW1rAmwc="},"fv":"58132e1d1f813b845382a2aeca4203b18d2ac807","ps":[]}
+,"sops-nix":{"sn":"sops-nix-src","kd":[1,{"ft":0,"ur":"https://github.com/Mic92/sops-nix/archive/60182817ee048ac94b4c68ea76d5ef2e8aac730d.tar.gz","ms":[],"ex":null}],"ha":{"al":0,"vl":"sha256-Y/JIHTnMlOabDfyaSBubWGLDIVGihLEUuoMhFvQKaDo="},"fv":"60182817ee048ac94b4c68ea76d5ef2e8aac730d","ps":[]}
+}
+,"p":{}
+}

@@ -1,7 +1,9 @@
 keys:
   - &primary age1ck9ukuf38w4gqldm7p5znpkmnuzkkrv48e2fd5mhqy857vdwe4es39ss3y
+  - &eggcarrier age1j2xc24vr9m92swtqkwkw3asqp645r60cmyv59rqvygkqa5ne4epsleetat
 creation_rules:
   - path_regex: secrets.yaml$
     key_groups:
       - age:
           - *primary
+          - *eggcarrier

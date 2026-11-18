@@ -1,0 +1,72 @@
+// ┏┓╻+╻ ╱┏┳┓┏┓┏┳┓┏┓╻
+// ┃┃┃┃┗━┓╹┃╹┣┫┃┃┃┣┫┃   Read the manpage:
+// ╹┗┛╹╱ ╹ ╹ ╹╹╹ ╹╹╹┗┛  $ man nixtamal-manifest
+version "1.5.0"
+inputs {
+	nixpkgs {
+		archive {
+			url "https://releases.nixos.org/nixos/unstable/{{fresh_value}}/nixexprs.tar.zst"
+			extension tar.zst
+		}
+		hash algorithm=SHA-256
+		fresh-cmd {
+			$ curl -Ls --http2 --compressed -o "/dev/null" -w "%{url_effective}" "https://channels.nixos.org/nixos-unstable"
+			| awk "-F/" "{print $NF}"
+		}
+	}
+	home-manager {
+		archive {
+			url "https://github.com/nix-community/home-manager/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/nix-community/home-manager.git" master
+			| cut -f1
+			| head -n1
+		}
+	}
+	lanzaboote {
+		archive {
+			url "https://github.com/nix-community/lanzaboote/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/nix-community/lanzaboote.git" master
+			| cut -f1
+		}
+	}
+	nix-index-database {
+		archive {
+			url "https://github.com/nix-community/nix-index-database/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/nix-community/nix-index-database.git" main
+			| cut -f1
+		}
+	}
+	nixos-anywhere {
+		archive {
+			url "https://github.com/nix-community/nixos-anywhere/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/nix-community/nixos-anywhere.git" main
+			| cut -f1
+		}
+	}
+	disko {
+		archive {
+			url "https://github.com/nix-community/disko/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/nix-community/disko.git" master
+			| cut -f1
+		}
+	}
+	sops-nix {
+		archive {
+			url "https://github.com/Mic92/sops-nix/archive/{{fresh_value}}.tar.gz"
+		}
+		fresh-cmd {
+			$ git ls-remote --branches "https://github.com/Mic92/sops-nix.git" master
+			| cut -f1
+		}
+	}
+}
