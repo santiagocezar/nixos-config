@@ -29,7 +29,7 @@
     gnupg
     kdePackages.qrca
     kdePackages.oxygen
-    kdePackages.oxygen-icons
+	kdePackages.oxygen-icons
     kdePackages.oxygen-sounds
     kdePackages.plasma-vault
     # (kdePackages.spectacle.override {

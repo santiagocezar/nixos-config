@@ -18,7 +18,7 @@
     bat
     just
     fzf # required for just --choose
-    lon
+    nixtamal
     micro
     ncdu
     fastfetch

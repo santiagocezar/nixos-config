@@ -1,5 +1,5 @@
 nixos:
-    sudo nixos-rebuild -A "$HOSTNAME" switch --no-reexec
+    sudo nixos-rebuild -A "$HOSTNAME" switch --no-reexec --fallback
 
 nixos-remote config host:
     #!/usr/bin/env bash

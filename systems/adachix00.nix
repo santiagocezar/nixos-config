@@ -33,6 +33,4 @@
   ];
 
   sops.age.keyFile = "/home/santi/.config/sops/age/keys.txt";
-
-  hardware.enableAllFirmware = true;
 }

@@ -7,4 +7,14 @@
       ClassicBondedOnly = false;
     };
   };
+
+  # allow bluetooth devices to wake from suspend
+  # https://wiki.archlinux.org/title/Bluetooth#Wake_from_suspend
+  services.udev.extraRules = ''
+    ACTION=="add", SUBSYSTEM=="usb", DRIVERS=="usb", \
+      ATTR{bDeviceClass}=="e0", \
+      ATTR{bDeviceProtocol}=="01", \
+      ATTR{bDeviceSubClass}=="01", \
+    ATTR{power/wakeup}="enabled"
+  '';
 }

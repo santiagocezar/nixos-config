@@ -24,6 +24,7 @@
     uv
     zed-editor
     gnumake
+	jujutsu
 
     # Education
     selfPkgs.pseint

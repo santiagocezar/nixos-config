@@ -12,7 +12,7 @@
     services/podman.nix
     # services/plausible.nix
     services/vikunja.nix
-    services/freshrss.nix
+    services/miniflux.nix
 
     users/santi.nix
     users/javier.nix
